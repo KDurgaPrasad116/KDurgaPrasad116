@@ -117,7 +117,7 @@ I'm a B.E. CSE (AI/ML) student at **JSS Academy of Technical Education, Bengalur
  
 🧰 **Power-ups:** `Python` `FastAPI` `LangChain` `FAISS` `Hugging Face` `RAG`
  
-[🔗 View repository](https://github.com/KDurgaPrasad116/REPO_NAME)
+[🔗 View repository](https://github.com/KDurgaPrasad116/Agent)
  
 ---
  
@@ -145,7 +145,7 @@ I'm a B.E. CSE (AI/ML) student at **JSS Academy of Technical Education, Bengalur
  
 🧰 **Power-ups:** `React` `TypeScript` `Yjs` `Hocuspocus` `WebSockets`
  
-[🔗 View repository](https://github.com/KDurgaPrasad116/REPO_NAME)
+[🔗 View repository](https://github.com/KDurgaPrasad116/SyncPad)
  
 ---
  
