@@ -2,7 +2,7 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,20,24,30&text=K%20Durga%20Prasad&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%20%C2%B7%20Software%20Engineer&descSize=18&descAlignY=58" alt="K Durga Prasad banner"/>
  
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=E75480&center=true&vCenter=true&width=700&height=50&lines=Hi!+I'm+K+Durga+Prasad+%F0%9F%8C%B8;I+build+backend+systems+that+scale+%E2%9A%99%EF%B8%8F;I+turn+documents+into+answers+with+RAG+%F0%9F%A4%96;Real-time+sync+with+CRDTs+%E2%9A%A1;150%2B+DSA+problems+and+counting+%F0%9F%A7%A9;Looking+for+SDE+%7C+Backend+%7C+Applied+AI+roles+%E2%9B%A9%EF%B8%8F" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=E75480&center=true&vCenter=true&width=700&height=50&lines=Hi!+I'm+K+Durga+Prasad+%F0%9F%8C%B8;I+build+backend+systems+that+scale+%E2%9A%99%EF%B8%8F;I+turn+documents+into+answers+with+RAG+%F0%9F%A4%96;Real-time+sync+with+CRDTs+%E2%9A%A1;150%2B+DSA+problems+and+counting+%F0%9F%A7%A9;Looking+for+SDE+%7C+Backend+%7C+Applied+AI+roles+%E2%9B%A9%EF%B8%8F" alt="Typing animation"/>
  
 **🌸 こんにちは、ようこそ！ Welcome to my corner of GitHub 🌸**
  
@@ -68,7 +68,7 @@ I'm a B.E. CSE (AI/ML) student at **JSS Academy of Technical Education, Bengalur
  
 <div align="center">
  
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2800&pause=800&color=FF69B4&center=true&vCenter=true&width=620&height=36&lines=Training+arc+loading...+%F0%9F%A5%8B;Every+skill+below+goes+into+a+real+project;Shipping+beats+tutorials+%F0%9F%9A%80" alt="Training arc"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2800&pause=800&color=FF69B4&center=true&vCenter=true&width=620&height=36&lines=Training+arc+loading...+%F0%9F%A5%8B;Every+skill+below+goes+into+a+real+project;Shipping+beats+tutorials+%F0%9F%9A%80" alt="Training arc"/>
  
 | Skill | Belt | Progress | Mission |
 |---|---|---|---|
@@ -184,25 +184,15 @@ I'm a B.E. CSE (AI/ML) student at **JSS Academy of Technical Education, Bengalur
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KDurgaPrasad116&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ff69b4&icon_color=ff9ecb&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KDurgaPrasad116&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff69b4&text_color=c9d1d9" alt="Top languages"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KDurgaPrasad116&theme=radical" alt="Profile details"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KDurgaPrasad116&theme=radical" alt="GitHub stats"/>
  
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=KDurgaPrasad116&hide_border=true&background=0d1117&ring=ff69b4&fire=ff9ecb&currStreakLabel=ff69b4&sideLabels=ff9ecb&currStreakNum=ffffff&sideNums=ffffff&dates=c9d1d9" alt="Streak"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KDurgaPrasad116&theme=radical" alt="Top languages by repo"/>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KDurgaPrasad116&theme=radical" alt="Top languages by commit"/>
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KDurgaPrasad116&bg_color=0d1117&color=ff9ecb&line=ff69b4&point=ffffff&area=true&hide_border=true" alt="Activity graph"/>
+<img src="https://streak-stats.demolab.com/?user=KDurgaPrasad116&hide_border=true&background=0d1117&ring=ff69b4&fire=ff9ecb&currStreakLabel=ff69b4&sideLabels=ff9ecb&currStreakNum=ffffff&sideNums=ffffff&dates=c9d1d9" alt="Streak"/>
  
-</div>
- 
-<br/>
- 
-## 🐍 Contribution Snake
- 
-<div align="center">
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KDurgaPrasad116/KDurgaPrasad116/output/github-snake-dark.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/KDurgaPrasad116/KDurgaPrasad116/output/github-snake.svg"/>
-</picture>
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KDurgaPrasad116&theme=radical&utcOffset=5.5" alt="Productive time"/>
  
 </div>
  
